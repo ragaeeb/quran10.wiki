@@ -1,6 +1,5 @@
 #summary The change log for the app.
 
-= Change Logs =
 v3.5.2.0:
  * Issue 158	If you switch the translation to anything other than English, tapping on a verse shows a blank tafsir page
  * Issue 159	Revert the backgrounded player feature
