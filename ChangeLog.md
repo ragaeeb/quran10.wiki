@@ -1,6 +1,149 @@
 #summary The change log for the app.
 
 v4.0.0.6:
+ * Add support for bookmarking last read position #1
+ * Reduce database file size by making translations lazily downloadable #2
+ * Add support for tafsir bookmarking #8
+ * Add additional invocation targets #11
+ * Arabic localization #13
+ * Implement juz picker #48
+ * Integrate with Canada Inc Library #49
+ * Break up tafsir into another database #52
+ * Improve search #54
+ * UI polish #55
+ * Performance and unit-testing #60
+ * Integrate Tafsir Saadi Arabic #63
+ * Integrate Tafsir Ibn Katheer Arabic #64
+ * Add similarities #78
+ * Update mushaf assets #80
+ * Implement google suggestions in search #85
+ * Implement now playing data #91
+ * Implement custom dialog for permission failures #107
+ * Add Transfers tab #112
+ * Feature Request: implement next and previous chapters actions #124
+ * Warn user when the device is offline #131
+ * Implement version checker #140
+ * Implement surah picker card #142
+ * Tafsir header text is showing outside of boundaries #147
+ * Split out reciters into database #152
+ * Time values are falling into active text #153
+ * Support Select Range for multiple surahs #157
+ * If user tries playing another ayat from context menu while an ayat is already playing both of them are showing the orange playing state #160
+ * Mushaf View Q30 #161
+ * Missing reciters #162
+ * Double highlight when tapping memorize while already playing #163
+ * Supplications are not ordered by verse number #164
+ * Basmalah is not using appropriate font #166
+ * Make Tafsir pages use a TextArea instead of Label #168
+ * 110:3 is not showing arabic #169
+ * Support ayat images #170
+ * Difficult to differentiate between fathah and dlammah In ha letter #172
+ * Pages are missing in Mushaf #175
+ * Implement quotes table #181
+ * Enable bulk mushaf downloading option #186
+ * Implement dynamic bookmark #187
+ * Improve app startup time #188
+ * Search results do not show up in the order of the Surahs #192
+ * Support playing Qu'ran from beginning to the end #196
+ * Implement setting to keep device awake during recitation #201
+ * Use me_quran font #208
+ * Update Help and Settings icons #209
+ * Bookmarks tab is missing title bar #210
+ * Change 'Clear Bookmarks' icon #211
+ * Change Supplication icon #212
+ * Supplications tab is missing title bar #213
+ * Change the icon for Hudhaifi, and Husayri reciters #216
+ * Add Husary recitation #217
+ * Add signature actions #218
+ * Detect when the user is offline #220
+ * Support ordering by dropdown in main Quran tab #222
+ * Implement side-by-side comparison of surahs #223
+ * Removing scaling effect on ayat press-and-hold #224
+ * Use custom spinner in Search tab #225
+ * Use custom spinner in surah page #226
+ * Use custom spinner in main chapters picker #227
+ * Improve random ayat performance #229
+ * Enable touch-sensitive keyboard scrolling on Passport #230
+ * Replace (SAW) in english translation with ﷺ symbol #232
+ * Show supplication count in main tabbed pane #233
+ * Inputting special characters like apostrophes in main surah search page fails the search #235
+ * Time formats are being picked up as Quran10 active text #236
+ * Show progress bar when mushaf page is downloading #238
+ * Keep the surah page title bar sticky so that we can easily navigate to the next surah at all times #240
+ * Implement backup and restore functionality #241
+ * Add addititional supplications #242
+ * When translations are enabled overlay transliteration on tap of arabic text #243
+ * Implement notices for removals #244
+ * Rename 'bookmarks' to Favourites #245
+ * Allow tagging for favourites #246
+ * Implement jump to top and jump to bottom in necessary places in the app #247
+ * Changing the font size causes flicker in surah page #249
+ * Use a spinner in the bookmarks page #250
+ * Implement ayat page #251
+ * In search results highlight the query match #252
+ * Implement surah restriction in search #253
+ * Don't request focus on surah picker text field on non-physical keyboard devices #254
+ * large amount of white space #255
+ * BlackBerry Classic support #256
+ * Implement Mushaf stretch mode #257
+ * letters are no longer readable #258
+ * Implement animations #259
+ * Indonesian localization #260
+ * French localization #261
+ * Spanish localization #263
+ * Download mushaf pages to the user's shared directory #265
+ * arabic un properly read after updating software BlackBerry 10 serial 10.3.1.1565 #267
+ * Implement free space checking before downloading files #268
+ * Show biography page #269
+ * Add additional regex matching for invocation #270
+ * Guard against network failures #271
+ * Tapping on header in Supplications page does not open surah page to the right verse #272
+ * Feature Request - Support multiple mushaf styles #275
+ * Feature Request - Support page jumping in Mushaf #276
+ * Recitations are showing up in the Music app #277
+ * Refactor code #278
+ * Implement automatic tafsir and translation updating #279
+ * Use native surah picker for mushaf sheet #280
+ * Implement biography page #281
+ * Implement locations view #282
+ * Clean up data folder #284
+ * App is sometimes showing new arabic font instead of the classical one #285
+ * Allow pinch gestures in the surah page to directly control the translation size #286
+ * Arabic verse is getting cut off #287
+ * Don't show the arabic and the translation in the title bar #289
+ * Display the duaa in the supplications pane directly #290
+ * Implement better tutorials #291
+ * Don't show full names for authors #293
+ * Can't seem to pan left to right in the mushaf mode #294
+ * Move tutorials and flags into their own settings file #296
+ * Maher bin Hamad Al-Mueaqly recitations don't work #297
+ * Remove Radio pane #298
+ * Clean up logging #299
+ * Show non-blocking prompts #308
+ * When launching another card from an existing one both cards closed once just one of them was dismissed #310
+ * Review all strings #312
+ * Display playback errors to the user #315
+ * Move the navigation buttons into the chapter title bar itself #316
+ * Move the follow button to the action bar #317
+ * Support P/N keyboard shortcuts to go to the next or previous page in the mushaf mode #331
+ * Open the Settings page when the app is launched on a fresh install #332
+ * App doesn't automatically try to resume downloads once the device is online again after being offline #339
+ * Fetch only last few characters of the body to determine the tafsir type #341
+ * Decorate the icons of tafsir in the chapter tafsir page #342
+ * Download All should just download all the images one by one #349
+ * Don't perform surah name invocation if Translation is set to None #353
+ * Don't create scene cover for card launches #355
+ * Integrate new video tutorial URI #365
+ * Controls listening to persistent change events are sometimes causing reference errors #371
+ * Fetch the mushaf settings after lazy initialization #372
+ * Destroyed objects are still listening to signals #373
+ * Compress images to reduce app size #409
+ * Implement search picker #411
+ * Add Share framework support #413
+ * Russian localization #414
+ * Turkish localization #415
+ * If user's locale is arabic, then default to None for translation #416
+ * Remove the app description from the help page #419
  * Advertise Salat10 & Sunnah10 apps #420
 
 v3.5.2.0:
