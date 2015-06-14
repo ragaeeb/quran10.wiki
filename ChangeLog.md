@@ -1,5 +1,8 @@
 #summary The change log for the app.
 
+v4.0.0.6:
+ * Advertise Salat10 & Sunnah10 apps #420
+
 v3.5.2.0:
  * Issue 158	If you switch the translation to anything other than English, tapping on a verse shows a blank tafsir page
  * Issue 159	Revert the backgrounded player feature
