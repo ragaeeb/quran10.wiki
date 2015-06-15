@@ -1,6 +1,7 @@
 #summary The change log for the app.
 
 v4.0.0.6:
+ * [[full list]](https://github.com/canadainc/quran10/issues?q=milestone%3A%22Quran10+v4.0.0.6%22+is%3Aclosed)
  * Add support for bookmarking last read position #1
  * Reduce database file size by making translations lazily downloadable #2
  * Add support for tafsir bookmarking #8
