@@ -1,5 +1,13 @@
 #summary The change log for the app.
 
+v4.0.1.0:
+ * https://github.com/canadainc/quran10/issues?q=milestone%3A%22Quran10+v4.0.1.0%22+is%3Aclosed
+ * Review dialog kept popping up over and over #423
+ * Sunnah10 and Salat10 deferred checks are failing #424
+ * Tafsir Ibn Kathir is not being ordered properly #425
+ * When doing the salutation suffix we should check if the is_companion is 1 instead of its existence #426
+ * Allow controlling whether extra spacing between arabic letters show up or not #427
+
 v4.0.0.6:
  * [[full list]](https://github.com/canadainc/quran10/issues?q=milestone%3A%22Quran10+v4.0.0.6%22+is%3Aclosed)
  * Add support for bookmarking last read position #1
