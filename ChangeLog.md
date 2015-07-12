@@ -1,5 +1,10 @@
 #summary The change log for the app.
 
+v4.0.1.1:
+ * Display the companions on the map with a different icon #432
+ * The kunya should be displayed before the name #428
+ * Remove Salah al Budair #429
+
 v4.0.1.0:
  * https://github.com/canadainc/quran10/issues?q=milestone%3A%22Quran10+v4.0.1.0%22+is%3Aclosed
  * Review dialog kept popping up over and over #423
