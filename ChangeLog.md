@@ -1,9 +1,9 @@
 #summary The change log for the app.
 
 v4.1.0.0:
-Check for newer tafsir updates if an article is not found #436
-Implement profile sharing #437
-Implement tafsir sharing #438
+ * Check for newer tafsir updates if an article is not found #436
+ * Implement profile sharing #437
+ * Implement tafsir sharing #438
 
 v4.0.1.1:
  * Display the companions on the map with a different icon #432
