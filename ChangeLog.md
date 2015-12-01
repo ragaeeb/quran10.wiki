@@ -1,5 +1,21 @@
 #summary The change log for the app.
 
+v4.3.0.0:
+ * Replace Translation dropdown icons with flags #215
+ * Restore Russian translations #439
+ * Update Urdu translation #440
+ * Restore German translation #441
+ * Restore Hausa translations #442
+ * Restore Bengali translation #444
+ * Implement Bosnian translation #445
+ * Implement Albanian translation #447
+ * Implement Uyghur translation #448
+ * Implement backwards compatibility for 10.2.1 #450
+ * German localization #451
+ * Thai localization #452
+ * App always reports newer translations are available #453
+ * Clear Cache should remove all other translations and tafsir in the data folder #454
+
 v4.1.0.0:
  * Check for newer tafsir updates if an article is not found #436
  * Implement profile sharing #437
