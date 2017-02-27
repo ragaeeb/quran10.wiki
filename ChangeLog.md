@@ -1,5 +1,39 @@
 #summary The change log for the app.
 
+v4.5.0.0:
+ * Restart the dismiss timer every time an action is pressed in the mushaf page #488
+ * Hide the left right arrows in the mushaf page after some time #487
+ * Remove Google Assistance #483
+ * Use new SimilarReference API to decorate similar ayat #482
+ * Implement smart searching #467
+ * Implement translators for quotes #476
+ * Capture ayat links from within the same process #474
+ * Remove non-Quran related views and flows #466
+ * Embed the translations in the app #465
+ * Clean out data folder for old translations and tafsir #481
+ * Escape all HTML characters before showing quote #461
+ * Use new showConfirmDialog API #460
+ * Additional tafsir tracking #79
+ * Additional non-textual tafsir tracking #144
+ * Open Range action does not work as expected in Juz mode #321
+ * When using Compare in Juz mode the page should scroll to the appropriate index #326
+ * Use authentic Spanish translation #446
+ * Implement mushaf pages mirror #459
+ * Allow adding bookmarks to page number as well #480
+ * Use a single instance of ComponentDefinition instead of multiple ones to save memory #430
+ * Support page-by-page downloads of recitation #5
+ * Missing verse in surah 3 between verse 191 and 192 #434
+ * Externalize host URLs into bar-descriptor #486
+ * Play Bismillah before start of each surah #171
+ * Implement tajweed recitation feature #456
+ * Implement searching with arabic tashkeel #484
+ * Implement latest tutorials API #478
+ * Implement articles tab #477
+ * If shared folder access is not available use app private directory #457
+ * Externalize ayat image downloading #475
+ * Add hindi localization support #489
+ * Embed tafsir in the app #469
+
 v4.3.0.0:
  * Replace Translation dropdown icons with flags #215
  * Restore Russian translations #439
